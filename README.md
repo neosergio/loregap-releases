@@ -51,7 +51,7 @@ only to the disk image, so the first launch works with no network connection.
 ## Verifying a download
 
 ```sh
-shasum -a 256 LoreGap-0.4.dmg     # compare against the checksum in the release notes
+shasum -a 256 LoreGap-0.5.dmg     # compare against the checksum in the release notes
 spctl --assess --type execute --verbose=2 /Applications/LoreGap.app
 ```
 
