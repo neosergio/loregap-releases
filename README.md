@@ -36,6 +36,12 @@ Everything is local. No account, no network, no telemetry. Your answers stay on 
 
 **[Latest release](https://github.com/neosergio/loregap-releases/releases/latest)**
 
+Or with Homebrew:
+
+```sh
+brew install --cask neosergio/tap/loregap
+```
+
 Requires macOS 14 or later. A universal binary: Apple Silicon and Intel.
 
 Every build is signed with a Developer ID certificate and notarised by Apple, so it opens
